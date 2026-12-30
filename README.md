@@ -49,6 +49,4 @@ A maior diferença é que aqui os links funcionam. O menu leva para a biografia 
 
 ## 🙏 Créditos
 
-O Kayn e o **League of Legends** são da [Riot Games](https://www.riotgames.com/pt-br). Esse é um projeto de fã, sem fins lucrativos e sem ligação com a empresa.
-
-As animações são da biblioteca [ScrollReveal](https://scrollrevealjs.org/), os ícones são do [Boxicons](https://boxicons.com/) e do [Remix Icon](https://remixicon.com/), e as fontes são do [Google Fonts](https://fonts.google.com/).
+O Kayn e o **League of Legends** são da [Riot Games](https://www.riotgames.com/pt-br). As animações são da biblioteca [ScrollReveal](https://scrollrevealjs.org/), os ícones são do [Boxicons](https://boxicons.com/) e do [Remix Icon](https://remixicon.com/), e as fontes são do [Google Fonts](https://fonts.google.com/).
